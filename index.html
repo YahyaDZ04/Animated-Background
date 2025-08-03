@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>i2zq Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      color: white;
+      height: 100vh;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .background {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(270deg, #000000, #1a1a1a, #333333);
+      background-size: 600% 600%;
+      animation: BackgroundMove 20s ease infinite;
+      z-index: -1;
+    }
+
+    @keyframes BackgroundMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      height: 100vh;
+      padding: 20px;
+    }
+
+    .about {
+      background-color: rgba(0, 0, 0, 0.7);
+      padding: 20px;
+      border-radius: 15px;
+      width: 300px;
+    }
+
+    .about h2 {
+      margin-bottom: 10px;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .link-btn {
+      background-color: rgba(255, 255, 255, 0.1);
+      border: none;
+      padding: 15px;
+      border-radius: 10px;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.3s;
+    }
+
+    .link-btn:hover {
+      background-color: rgba(255, 255, 255, 0.3);
+    }
+
+    .link-btn .copy {
+      background: rgba(255, 255, 255, 0.2);
+      padding: 5px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .link-btn .copy:hover {
+      background: rgba(255, 255, 255, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="background"></div>
+
+  <div class="container">
+    <div class="about">
+      <h2>About Me</h2>
+      <p>ا me Nime Yahya <br>
+      age 17 <br>
+      I live in Algeria <br>
+      Develope <br>
+      <ul>
+    </div>
+
+    <div class="links">
+      <button class="link-btn">GitHub <span>Visit</span></button>
+      <button class="link-btn">Steam <span>Visit</span></button>
+      <button class="link-btn">TikTok <span>Visit</span></button>
+      <button class="link-btn">Discord <span class="copy" onclick="copyDiscord()">Copy</span></button>
+    </div>
+  </div>
+
+  <script>
+    function copyDiscord() {
+      navigator.clipboard.writeText("i2zq");
+      alert("Copied: i2zq");
+    }
+  </script>
+
+</body>
+</html>
